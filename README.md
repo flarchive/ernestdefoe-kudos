@@ -2,13 +2,14 @@
 
 > **Read-only archive of released versions of ernestdefoe/kudos.** Not for installation: use [Packagist](https://packagist.org/packages/ernestdefoe/kudos) or the [upstream repository](https://github.com/ernestdefoe/kudos).
 
-**0** versions archived · Latest: [`1.0.1`](https://github.com/flarchive/ernestdefoe-kudos/tree/archive/v1.0.1) · License: `MIT` · Flarum: `^2.0`
+**2** versions archived · Latest: [`1.0.1`](https://github.com/flarchive/ernestdefoe-kudos/tree/archive/v1.0.1) · License: `MIT` · Flarum: `^2.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `1.0.0` | 2026-11-10 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-kudos/tree/archive/v1.0.0) |
+| `1.0.1` | 2026-12-20 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-kudos/tree/archive/v1.0.1) |
 
 Catalog entry: [packages/ernestdefoe-kudos.json](https://github.com/flarchive/archive-index/blob/main/packages/ernestdefoe-kudos.json)
 
